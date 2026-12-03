@@ -405,6 +405,7 @@ Awesome list of awesome lists
 ## Hardware
 
 - [Robotics](https://github.com/Kiloreux/awesome-robotics)
+- [Embodied AI](https://github.com/fendouai/awesome-embodied-ai)
 - [Internet of Things](https://github.com/HQarroum/awesome-iot)
 - [Electronics](https://github.com/monostable/awesome-electronics) - For electronic engineers and hobbyists.
 - [Bluetooth Beacons](https://github.com/beaconinside/awesome-beacon)
